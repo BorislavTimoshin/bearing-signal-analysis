@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "bearing_ids": [
+    "K001",
+    "K002",
+    "K003",
+    "K004",
+    "K005",
+    "K006",
+    "KA04",
+    "KA15",
+    "KA16",
+    "KA22",
+    "KA30"
+  ],
+  "mode": "N15_M07_F10",
+  "source_url": "https://groups.uni-paderborn.de/kat/BearingDataCenter/",
+  "expected_repeats": 20,
+  "expected_fs_hz": 64000,
+  "documented_duration_s": 4,
+  "vibration_channel": "vibration_1",
+  "grid_relative_tolerance": 1e-06,
+  "fs_relative_tolerance": 1e-06,
+  "duplicate_block_samples": 4096,
+  "nominal_rpm": 1500,
+  "nominal_torque_Nm": 0.7,
+  "nominal_radial_force_N": 1000,
+  "calibration_status": "not_verified",
+  "session_status": "not_established",
+  "license": "CC-BY-NC-4.0",
+  "documentation_url": "https://mb.uni-paderborn.de/en/kat/research/bearing-datacenter/data-sets-and-download"
+}

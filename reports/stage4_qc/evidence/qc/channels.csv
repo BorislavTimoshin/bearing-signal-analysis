@@ -1,0 +1,1 @@
+﻿recording_id,bearing_id,channel_index,name,unit_reported,unit_status,n,nonfinite_samples,fs_from_grid_hz,uniform_grid,grid_relative_error,span_s,n_over_fs_s,mean,std,minimum,maximum,constant,extrema_fraction,adjacent_extrema_pairs,possible_saturation,signal_sha256,time_sha256,metadata,issues

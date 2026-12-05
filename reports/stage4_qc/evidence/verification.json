@@ -1,0 +1,18 @@
+{
+  "archive_sha256": "1c07064075cbaee5a8d54c5b66162f2804397ee7abec3d6f2cb1250ecd5574e5",
+  "original_file_count": 239,
+  "unchanged_original_files": 239,
+  "pytest_passed": 88,
+  "legacy_tests": 51,
+  "new_tests": 37,
+  "ruff": "passed",
+  "downloads_attempted": 11,
+  "downloads_succeeded": 0,
+  "actual_full_records": 0,
+  "expected_records": 220,
+  "real_RAR_decoding_tested": false,
+  "real_full_MAT_QC_tested": false,
+  "windows_pycharm_tested": false,
+  "classifier_trained": false,
+  "new_resampling_performed": false
+}

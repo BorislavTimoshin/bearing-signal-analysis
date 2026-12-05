@@ -1,0 +1,2 @@
+# Only for selective RAR extraction. Existing scientific dependencies unchanged.
+rarfile==4.2

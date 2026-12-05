@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "expected_records": 220,
+  "present_unique_files": 0,
+  "missing_records": 220,
+  "signal_checks_pass": 0,
+  "unexpected_files": [],
+  "duplicates": [],
+  "channel_fingerprints_name_unit_fs": [],
+  "vibration_units_observed": [],
+  "different_vibration_unit_labels": false,
+  "channels_with_qc_issues": 0,
+  "ready_for_diagnostic_run": false,
+  "readiness_reason": "Requires complete QC, metadata review and explicit diagnostic-run agreement",
+  "limitations": [
+    "No independent calibration verification or ADC rail limits",
+    "Session, mounting, gain and lifetime-batch links require documentary review",
+    "Aligned-block screening cannot exclude arbitrary shifted overlaps",
+    "No resampling, segmentation for training, normalization or classification performed"
+  ]
+}

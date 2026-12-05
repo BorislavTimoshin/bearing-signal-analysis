@@ -1,0 +1,71 @@
+{
+  "action": "fetch",
+  "results": [
+    {
+      "bearing_id": "K001",
+      "status": "error",
+      "url": "https://groups.uni-paderborn.de/kat/BearingDataCenter/K001.rar",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "bearing_id": "K002",
+      "status": "error",
+      "url": "https://groups.uni-paderborn.de/kat/BearingDataCenter/K002.rar",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "bearing_id": "K003",
+      "status": "error",
+      "url": "https://groups.uni-paderborn.de/kat/BearingDataCenter/K003.rar",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "bearing_id": "K004",
+      "status": "error",
+      "url": "https://groups.uni-paderborn.de/kat/BearingDataCenter/K004.rar",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "bearing_id": "K005",
+      "status": "error",
+      "url": "https://groups.uni-paderborn.de/kat/BearingDataCenter/K005.rar",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "bearing_id": "K006",
+      "status": "error",
+      "url": "https://groups.uni-paderborn.de/kat/BearingDataCenter/K006.rar",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "bearing_id": "KA04",
+      "status": "error",
+      "url": "https://groups.uni-paderborn.de/kat/BearingDataCenter/KA04.rar",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "bearing_id": "KA15",
+      "status": "error",
+      "url": "https://groups.uni-paderborn.de/kat/BearingDataCenter/KA15.rar",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "bearing_id": "KA16",
+      "status": "error",
+      "url": "https://groups.uni-paderborn.de/kat/BearingDataCenter/KA16.rar",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "bearing_id": "KA22",
+      "status": "error",
+      "url": "https://groups.uni-paderborn.de/kat/BearingDataCenter/KA22.rar",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "bearing_id": "KA30",
+      "status": "error",
+      "url": "https://groups.uni-paderborn.de/kat/BearingDataCenter/KA30.rar",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    }
+  ]
+}

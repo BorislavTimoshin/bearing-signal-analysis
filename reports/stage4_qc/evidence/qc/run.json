@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-11-21T07:39:31.144507+00:00",
+  "action": "qc",
+  "config_sha256": "bb49e89831fa2edb4d80a9f0c0fa512dff28cb32587c95824f0340ab95ffc58b",
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "rarfile": "4.2"
+  },
+  "code_sha256": {
+    "stage4_qc.py": "5960b6edeb6f8b00f093f0847b8c47cc4ddbc4bf34ea77c410a22b3a0d2c72fd",
+    "paderborn_qc.py": "684d00d1389101bdb1984adb18484e7bf40dcf6dcc7e9a7f2ac2567d99e775f7"
+  },
+  "io_code_sha256": "9184eae53aefec443eec6ade032585d4fe555d7caa751e6f11f97bc32eb36f9c"
+}

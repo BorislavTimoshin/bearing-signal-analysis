@@ -1,0 +1,65 @@
+{
+  "version": "VA.1",
+  "qc_run": "20261201T140343425370Z",
+  "qc_csv_sha256": "fee7101be9e7c122aaecaaed0890777b261936d80ba9a977ff223dd6f6e82035",
+  "ids": [
+    "N15_M07_F10_K001_1",
+    "N15_M07_F10_K003_1",
+    "N15_M07_F10_KA22_1",
+    "N15_M07_F10_KA04_5"
+  ],
+  "source_hz": 64000,
+  "fs": 51200,
+  "rates": [
+    51200,
+    25600
+  ],
+  "bands": [
+    [
+      500,
+      10000
+    ],
+    [
+      6000,
+      10000
+    ]
+  ],
+  "band": [
+    500,
+    10000
+  ],
+  "base_method": "poly",
+  "base_detrend": "constant",
+  "order": 5,
+  "window_size": 2048,
+  "overlap_ratio": 0.5,
+  "phase_limit_samples": 0.25,
+  "geometry": {
+    "KA04": [
+      8,
+      6.75,
+      28.55,
+      0
+    ],
+    "KA22": [
+      8,
+      6.75,
+      29.05,
+      0
+    ],
+    "K001": [
+      8,
+      6.75,
+      29.05,
+      0
+    ],
+    "K003": [
+      8,
+      6.75,
+      29.05,
+      0
+    ]
+  },
+  "geometry_source": "https://groups.uni-paderborn.de/kat/BearingDataCenter/{bearing_id}.rar : {bearing_id}/{bearing_id}.pdf",
+  "qc_snapshot_sha256": "5501c8a0d487daa96f0b0b19ba6190a618fd4f57c3b0c2090eb0ea203afbf029"
+}

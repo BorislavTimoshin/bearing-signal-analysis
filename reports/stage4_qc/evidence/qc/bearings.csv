@@ -1,0 +1,12 @@
+﻿bearing_id,label,origin,mode,expected_records,present_unique_files,signal_checks_pass,missing_records,review_or_error,archive_present
+K001,Healthy,undamaged,N15_M07_F10,20,0,0,20,0,False
+K002,Healthy,undamaged,N15_M07_F10,20,0,0,20,0,False
+K003,Healthy,undamaged,N15_M07_F10,20,0,0,20,0,False
+K004,Healthy,undamaged,N15_M07_F10,20,0,0,20,0,False
+K005,Healthy,undamaged,N15_M07_F10,20,0,0,20,0,False
+K006,Healthy,undamaged,N15_M07_F10,20,0,0,20,0,False
+KA04,OR,accelerated_lifetime,N15_M07_F10,20,0,0,20,0,False
+KA15,OR,accelerated_lifetime,N15_M07_F10,20,0,0,20,0,False
+KA16,OR,accelerated_lifetime,N15_M07_F10,20,0,0,20,0,False
+KA22,OR,accelerated_lifetime,N15_M07_F10,20,0,0,20,0,False
+KA30,OR,accelerated_lifetime,N15_M07_F10,20,0,0,20,0,False
