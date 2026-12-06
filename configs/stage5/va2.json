@@ -1,0 +1,172 @@
+{
+  "version": "VA2.1",
+  "classes": {
+    "healthy": 0,
+    "outer_race": 1,
+    "inner_race": 2
+  },
+  "records": [
+    {
+      "adapter": "paderborn",
+      "recording_id": "N15_M07_F10_K001_1",
+      "class_name": "healthy",
+      "pilot": true
+    },
+    {
+      "adapter": "paderborn",
+      "recording_id": "N15_M07_F10_K003_1",
+      "class_name": "healthy",
+      "pilot": true
+    },
+    {
+      "adapter": "paderborn",
+      "recording_id": "N15_M07_F10_KA04_5",
+      "class_name": "outer_race",
+      "pilot": true
+    },
+    {
+      "adapter": "paderborn",
+      "recording_id": "N15_M07_F10_KA22_1",
+      "class_name": "outer_race",
+      "pilot": true
+    },
+    {
+      "adapter": "paderborn",
+      "recording_id": "N15_M07_F10_K002_18",
+      "class_name": "healthy",
+      "pilot": false
+    },
+    {
+      "adapter": "paderborn",
+      "recording_id": "N15_M07_F10_KA22_18",
+      "class_name": "outer_race",
+      "pilot": false
+    },
+    {
+      "adapter": "paderborn",
+      "recording_id": "N15_M07_F10_KA04_1",
+      "class_name": "outer_race",
+      "pilot": false
+    },
+    {
+      "adapter": "teacher_excel",
+      "recording_id": "EX_H",
+      "file": "хор.xlsx",
+      "class_name": "healthy",
+      "pilot": true,
+      "sha256": "b44c8b7463e0b60fbf74c70e13f45280226e19e7446cff4b7cb5fa5ad5ee8d84"
+    },
+    {
+      "adapter": "teacher_excel",
+      "recording_id": "EX_OR",
+      "file": "ДНК.xlsx",
+      "class_name": "outer_race",
+      "pilot": true,
+      "sha256": "00369c9f7ab958331bfec87a28ab0c12334deb887d45ed08554026322f9b5cf7"
+    },
+    {
+      "adapter": "teacher_excel",
+      "recording_id": "EX_IR",
+      "file": "ДВК.xlsx",
+      "class_name": "inner_race",
+      "pilot": true,
+      "sha256": "7e8fe7f4f2a14261f2fcdcd6b488c2cc26ada0dbaca10dced982c4e00447162b"
+    }
+  ],
+  "fs": 51200,
+  "segment_seconds": 1,
+  "overlap": 0.25,
+  "band": [
+    6000,
+    10000
+  ],
+  "comparison_bands": [
+    [
+      500,
+      10000
+    ],
+    [
+      6000,
+      10000
+    ]
+  ],
+  "detrend": "constant",
+  "order": 5,
+  "normalization": "individual_z_full_filtered_record",
+  "fft_window": "hann",
+  "fft_range_hz": [
+    6000,
+    10000
+  ],
+  "env_range_hz": [
+    0,
+    800
+  ],
+  "group_widths_hz": [
+    1,
+    2,
+    4
+  ],
+  "stft": {
+    "enabled": true,
+    "nperseg": 1024,
+    "noverlap": 768,
+    "window": "hann",
+    "range_hz": [
+      6000,
+      10000
+    ],
+    "scale": "amplitude",
+    "log_db": false
+  },
+  "paderborn": {
+    "fs": 64000,
+    "window_seconds": 4,
+    "phase_limit": 0.25,
+    "short_dt": 0.5,
+    "long_dt": 1.5,
+    "large_fraction": 0.01,
+    "qc_run": "20261201T140343425370Z",
+    "qc_csv_sha256": "fee7101be9e7c122aaecaaed0890777b261936d80ba9a977ff223dd6f6e82035",
+    "qc_snapshot_sha256": "5501c8a0d487daa96f0b0b19ba6190a618fd4f57c3b0c2090eb0ea203afbf029",
+    "geometry": {
+      "KA04": [
+        8,
+        6.75,
+        28.55,
+        0
+      ],
+      "KA22": [
+        8,
+        6.75,
+        29.05,
+        0
+      ],
+      "K001": [
+        8,
+        6.75,
+        29.05,
+        0
+      ],
+      "K003": [
+        8,
+        6.75,
+        29.05,
+        0
+      ]
+    },
+    "geometry_source": "https://groups.uni-paderborn.de/kat/BearingDataCenter/{bearing_id}.rar : {bearing_id}/{bearing_id}.pdf",
+    "source_labels": {
+      "Healthy": "healthy",
+      "OR": "outer_race",
+      "IR": "inner_race"
+    }
+  },
+  "peak_rule": {
+    "search_hz": 1.5,
+    "background_half_width_hz": 6,
+    "ratio_threshold": 3
+  },
+  "excel_order": "column",
+  "unknown": "unknown"
+}
